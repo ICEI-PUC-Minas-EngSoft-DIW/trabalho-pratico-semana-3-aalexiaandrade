@@ -8,17 +8,17 @@ Nessa atividade, você deverá montar a página inicial do projeto escolhido, a 
 
 ## Informações Gerais
 
-- Nome:
-- Matricula:
-- Proposta de projeto escolhida:
-- Breve descrição sobre seu projeto:
+- Nome: Aléxia Fernanda Alves de Andrade
+- Matricula: 904175
+- Proposta de projeto escolhida: Site de venda de produtos de maquiagem
+- Breve descrição sobre seu projeto: Planejo desenvolver um site de venda de produtos de maquiagem, onde os usuários poderão navegar por diferentes categorias, filtrar itens de acordo com suas preferências, verificar preços e informações detalhadas de cada produto, além de conhecer os métodos de pagamento disponíveis. O site terá uma experiência prática e intuitiva, facilitando a escolha e a compra dos produtos
 
 
 ## Print do(s) wireframe(s) criado
 
-<<  COLOQUE A IMAGEM AQUI >>
+![Wireframa](public/layout.png)
 
 
 ## Print da home-page criada
 
-<<  COLOQUE A IMAGEM AQUI >>
+![Home Page](public/site.png)
